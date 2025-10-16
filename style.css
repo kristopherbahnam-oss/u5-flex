@@ -1,0 +1,47 @@
+.primary-navigation{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+
+
+}
+
+nav{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(255, 0, 242);
+    color: rgb(255, 255, 255);
+    padding-inline: 1rem;
+}
+
+.logo{
+   height: 32px;
+   width: 32px;
+}
+
+.flex-layout{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+
+}
+
+.nav-link{
+    text-decoration: none;
+    color: white;
+}
+   
+
+body{
+    margin: 0;
+    font-size: 14px;
+}
+
+a:hover{
+    color: grey;
+}
